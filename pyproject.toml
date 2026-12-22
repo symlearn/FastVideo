@@ -73,7 +73,7 @@ dependencies = [
     # Training Dependencies
     "torchdata",
     "pyarrow",
-    "datasets==4.0.0",
+    "datasets==5.0.1",
     "av",
 
     # Preprocessing Dependencies
